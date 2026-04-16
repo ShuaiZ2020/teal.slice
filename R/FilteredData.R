@@ -717,7 +717,7 @@ FilteredData <- R6::R6Class( # nolint
           class = "row",
           tags$div(
             class = "col-sm-9",
-            tags$label("Active Filter Summary", class = "text-primary mb-4")
+            tags$label("有效筛选汇总", class = "text-primary mb-4")
           ),
           tags$div(
             class = "col-sm-3",
