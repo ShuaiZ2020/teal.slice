@@ -227,7 +227,7 @@ FilteredDataset <- R6::R6Class( # nolint
                     tags$i(
                       id = ns("add_filter_icon"),
                       class = "fa fa-plus",
-                      title = "fold/expand transform panel",
+                      title = "折叠/展开数据集筛选",
                       onclick = sprintf(
                         "togglePanelItems(this, '%s', 'fa-plus', 'fa-minus');",
                         ns("add_panel")
@@ -321,7 +321,7 @@ FilteredDataset <- R6::R6Class( # nolint
               tags$i(
                 id = session$ns("collapse_icon"),
                 class = "fa fa-angle-down",
-                title = "fold/expand dataset filters",
+                title = "折叠/展开数据集筛选",
                 # TODO: clickWhenClassPresent() is used to hide the add_ui pannel during a collapse of the UI.
                 # In the future, it should be completely handled by collapsing the UI by positioning.
                 onclick = sprintf(

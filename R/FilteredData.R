@@ -553,7 +553,7 @@ FilteredData <- R6::R6Class( # nolint
         include_js_files(pattern = "togglePanelItems"),
         tags$div(
           style = "display: flex; justify-content: space-between;",
-          tags$span("Active Filter Variables", class = "text-primary", style = "font-weight: 700;"),
+          tags$span("有效筛选变量", class = "text-primary", style = "font-weight: 700;"),
           tags$div(
             style = "min-width: 60px;",
             uiOutput(ns("remove_all_filters_ui")),
@@ -561,7 +561,7 @@ FilteredData <- R6::R6Class( # nolint
               class = "remove_all",
               tags$i(
                 class = "fa fa-angle-down",
-                title = "fold/expand ...",
+                title = "折叠/展开 ...",
                 onclick = sprintf(
                   "togglePanelItems(this, ['%s', '%s'], 'fa-angle-down', 'fa-angle-right');",
                   ns("filter_active_vars_contents"),
@@ -725,7 +725,7 @@ FilteredData <- R6::R6Class( # nolint
               class = "filter-icon",
               tags$i(
                 class = "fa fa-angle-down",
-                title = "fold/expand ...",
+                title = "折叠/展开 ...",
                 onclick = sprintf(
                   "togglePanelItems(this, '%s', 'fa-angle-down', 'fa-angle-right');",
                   ns("filters_overview_contents")
@@ -771,7 +771,7 @@ FilteredData <- R6::R6Class( # nolint
 
             datasets_df <- self$get_filter_overview(datanames = active_datanames())
 
-            attr(datasets_df$dataname, "label") <- "Data Name"
+            attr(datasets_df$dataname, "label") <- "数据集"
 
             if (!is.null(datasets_df$obs)) {
               # some datasets (MAE colData) doesn't return obs column
@@ -783,7 +783,7 @@ FilteredData <- R6::R6Class( # nolint
                   ""
                 )
               )
-              attr(datasets_df$obs_str_summary, "label") <- "Obs"
+              attr(datasets_df$obs_str_summary, "label") <- "行数"
             }
 
 
@@ -922,7 +922,7 @@ FilteredData <- R6::R6Class( # nolint
             ns("show"),
             label = NULL,
             icon = icon("plus", lib = "font-awesome"),
-            title = "Available filters",
+            title = "可用的筛选",
             class = "remove pull-right"
           ),
           tags$div(
