@@ -473,7 +473,7 @@ FilterStates <- R6::R6Class( # nolint
                   selected = NULL,
                   options = shinyWidgets::pickerOptions(
                     liveSearch = TRUE,
-                    noneSelectedText = "选择想要筛选的变量"
+                    noneSelectedText = "添加筛选"
                   )
                 )
               )

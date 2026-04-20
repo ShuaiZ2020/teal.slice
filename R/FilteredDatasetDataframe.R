@@ -232,7 +232,7 @@ DataframeFilteredDataset <- R6::R6Class( # nolint
     ui_add = function(id) {
       ns <- NS(id)
       tagList(
-        tags$label("添加", tags$code(self$get_dataname()), "筛选"),
+        # tags$label("添加", tags$code(self$get_dataname()), "筛选"),
         private$get_filter_states()[["filter"]]$ui_add(id = ns("filter"))
       )
     },
