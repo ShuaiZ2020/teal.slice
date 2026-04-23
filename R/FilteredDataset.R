@@ -210,6 +210,7 @@ FilteredDataset <- R6::R6Class( # nolint
       if_multiple_filter_states <- length(private$get_filter_states()) > 1
       tags$span(
         id = id,
+        class = "filter-dataset-section",
         include_css_files("filter-panel"),
         include_js_files(pattern = "icons"),
         tags$div(
